@@ -19,8 +19,8 @@ describe('useRandomColors', () => {
     vi.spyOn(Math, 'random')
       .mockReturnValueOnce(0)
       .mockReturnValueOnce(0.5)
-      .mockReturnValueOnce(1)
-      .mockReturnValueOnce(1)
+      .mockReturnValueOnce(0.999)
+      .mockReturnValueOnce(0.999)
       .mockReturnValueOnce(0)
       .mockReturnValueOnce(0.5);
 

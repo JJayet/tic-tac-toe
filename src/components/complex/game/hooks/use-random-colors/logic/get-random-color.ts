@@ -1,6 +1,6 @@
-const CHANNEL_MAX = 255;
+const CHANNEL_LEVELS = 256;
 
-const drawChannel = (): number => Math.round(Math.random() * CHANNEL_MAX);
+const drawChannel = (): number => Math.floor(Math.random() * CHANNEL_LEVELS);
 
 export const getRandomColor = (): string => {
   const red = drawChannel();
