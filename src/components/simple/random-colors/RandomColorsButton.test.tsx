@@ -39,9 +39,9 @@ describe('RandomColorsButton component', () => {
     expect(handleClick).toHaveBeenCalledTimes(2);
   });
 
-  it('should render without any status prop, so no game state can hide it', () => {
-    // The component takes no status prop: it is always rendered.
-    // Game-level behaviour across status changes is not covered by this unit test.
+  it('should render the button standalone, as it takes no status prop', () => {
+    // Isolated rendering only: this unit test does not cover game-level
+    // visibility across status changes (in progress / finished).
     appRender(<RandomColorsButton onClick={vi.fn()} />);
 
     expect(
